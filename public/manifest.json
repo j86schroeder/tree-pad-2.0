@@ -1,0 +1,8 @@
+{
+  "short_name": "Tree Pad 2.0",
+  "name": "Tree Pad 2.0",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#202020",
+  "background_color": "#202020"
+}
